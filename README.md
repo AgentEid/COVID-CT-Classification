@@ -130,7 +130,6 @@ COVID-CT-Classification/
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_model_training.ipynb
-│   └── 03_genetic_algorithm_optimization.ipynb
 ├── scans/                 # Excluded from GitHub
 ├── .gitignore
 └── README.md
@@ -151,6 +150,5 @@ The dataset is stored locally and excluded from the repository.
 
 - `01_data_exploration.ipynb`: Dataset exploration and image analysis.
 - `02_model_training.ipynb`: Model training, evaluation, and image prediction.
-- `03_genetic_algorithm_optimization.ipynb`: Genetic Algorithm-based hyperparameter optimization.
 
 The notebooks contain the implementation and analysis for each stage of the project.
